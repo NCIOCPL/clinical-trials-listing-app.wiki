@@ -3,7 +3,7 @@ This page outlines the steps to follow for creating the Disease and Intervention
 ## Update the Frontend Globals Config
 1. Login to Drupal
 2. On the content screen (`/admin/content`) navigate to the Frontend Globals Config Editor
-    a. Configuration > System > Frontend Globals Config Editor
+    1. Configuration > System > Frontend Globals Config Editor
 3. Enter into the Frontend Globals JSON Config Object:
 ```
 {
@@ -47,28 +47,28 @@ This page outlines the steps to follow for creating the Disease and Intervention
 2. On the content screen (`/admin/content`) click the "+Add content" button
 3. Select Application Page as the type
 4. Setup all the necessary metadata
-    a. Disease
-        I.   Section: /about-cancer/treatment/clinical-trials
-        II.  Pretty URL: disease
-        III. Page Title: Disease Dynamic Trial Listing Page
-        IV.  Browser Title: Disease Dynamic Trial Listing Page
-        V.   Meta Description: Disease Dynamic Trial Listing View Page
-    2. Intervention
-        I.   Section: /about-cancer/treatment/clinical-trials
-        II.  Pretty URL: disease
-        III. Page Title: Intervention Dynamic Trial Listing Page
-        IV.  Browser Title: Intervention Dynamic Trial Listing Page
-        V.   Meta Description: Intervention Dynamic Trial Listing View Page
+    1. Disease
+        1. Section: /about-cancer/treatment/clinical-trials
+        2. Pretty URL: disease
+        3. Page Title: Disease Dynamic Trial Listing Page
+        4. Browser Title: Disease Dynamic Trial Listing Page
+        5. Meta Description: Disease Dynamic Trial Listing View Page
+    1. Intervention
+        1. Section: /about-cancer/treatment/clinical-trials
+        2. Pretty URL: disease
+        3. Page Title: Intervention Dynamic Trial Listing Page
+        4. Browser Title: Intervention Dynamic Trial Listing Page
+        5. Meta Description: Intervention Dynamic Trial Listing View Page
 5. For the Application Module field, select "JS-Only App Module"
 6. Enter the config in the App Module Instance Settings field. See below for the configs for Disease and Intervention.
-    NOTE: The values for the following fields may need to be updated with the netstorage location of the most recent release of `clinical-trials-listing-app`
-        I.   appCssUri
-        II.  appJsUri
-        III. cisBannerImgUrlLarge
-        IV.  cisBannerImgUrlSmall
+    1. NOTE: The values for the following fields may need to be updated with the netstorage location of the most recent release of `clinical-trials-listing-app`
+        1. appCssUri
+        2. appJsUri
+        3. cisBannerImgUrlLarge
+        4. cisBannerImgUrlSmall
 7. For Application Module Page Template, select "Display Left Nav"
 8. Push the item through the workflow into Published state
-    NOTE: You may need to clear the Drupal cache for the page to work.
+    1. NOTE: You may need to clear the Drupal cache for the page to work.
 
 **Config Format**
 
